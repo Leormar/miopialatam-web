@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T12:00:48.709148+00:00",
-  "date_display": "30 Nov 2026",
+  "generated_at": "2026-12-01T01:11:57.051666+00:00",
+  "date_display": "01 Dec 2026",
   "items": [
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "How Refractive States Rewire Retinal Blood Flow",
-      "url": "https://reviewofmm.com/how-refractive-states-rewire-retinal-blood-flow/",
-      "summary_es": "Estudio comparativo mediante SS-OCTA que evalúa cómo diferentes estados refractivos en niños generan cambios región-específicos en el espesor de capas retinianas, densidad vascular y características coroides, demostrando que la miopía implica alteraciones estructurales más allá del error refractivo.",
+      "title": "How to Talk to Parents Who Want to ‘Wait and See’",
+      "url": "https://reviewofmm.com/how-to-talk-to-parents-who-want-to-wait-and-see/",
+      "summary_es": "Estrategia de comunicación con padres que desean posponer el inicio de manejo miópico. El artículo aborda cómo abordar la resistencia parental ante la recomendación de tratamiento en pacientes pediátricos con miopía progresiva y factores de riesgo establecidos, proporcionando herramientas para el consejería en consulta.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -17,7 +17,7 @@
       "source_short": "RoMM",
       "title": "SUNY Optometry Brings Breakthrough Vision Tech to Kids Nationwide",
       "url": "https://reviewofmm.com/suny-optometry-brings-breakthrough-vision-tech-to-kids-nationwide/",
-      "summary_es": "SUNY Optometry participó en ensayos clínicos multicéntricos que contribuyeron a la aprobación FDA de los lentes Essilor Stellest, reconocidos como uno de los mejores inventos de 2026 por TIME Magazine, consolidando evidencia científica para control de miopía pediátrica.",
+      "summary_es": "SUNY Optometry participó en ensayos clínicos multicéntricos que contribuyeron a la autorización FDA de los lentes Essilor Stellest para control de miopía, reconocidos como uno de los mejores inventos de 2026 por la revista TIME.",
       "category": "INDUSTRY",
       "category_color": "#D42B2B",
       "category_label": "Industria"
@@ -25,9 +25,9 @@
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "Efficacy and Safety of Repeated Low-Level Red Light Therapy in Myopia Control",
-      "url": "https://reviewofmm.com/repeated-low-level-red-light-therapy-in-myopia-control/",
-      "summary_es": "Revisión sistemática y metaanálisis de 2026 evalúa la eficacia y seguridad de la terapia de luz roja de bajo nivel en el control de la miopía, analizando 19 estudios con 2.586 niños y reportando reducciones sustanciales en elongación axial, aunque persisten interrogantes sobre seguridad a largo plazo.",
+      "title": "Completed 3-Year PROTECT Randomized Controlled Trial Clinical Update",
+      "url": "https://reviewofmm.com/completed-3-year-protect-randomized-controlled-trial-clinical-update/",
+      "summary_es": "Se completaron los resultados a tres años del ensayo clínico aleatorizado PROTECT de Visioneeering Technologies, demostrando la efectividad de las lentes de contacto multifocales NaturalVue en el control de la miopía pediátrica con progresión mínima y reducción del alargamiento axial.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -35,9 +35,9 @@
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "How to Create A Successful Myopia Management Schedule",
-      "url": "https://reviewofmm.com/how-to-create-a-successful-myopia-management-schedule/",
-      "summary_es": "Artículo que aborda la importancia de personalizar el cronograma de seguimiento en pacientes con manejo de miopía, considerando edad, refracción inicial, longitud axial, modalidad terapéutica y factores familiares para optimizar el control de la progresión.",
+      "title": "The Most Common Myopia Management Pitfalls and How to Avoid Them",
+      "url": "https://reviewofmm.com/the-most-common-myopia-management-pitfalls-and-how-to-avoid-them/",
+      "summary_es": "Artículo que aborda los errores comunes en la implementación de programas de manejo de miopía y proporciona estrategias prácticas para evitarlos, incluyendo capacitación de personal, comunicación con padres y protocolos clínicos efectivos en la consulta oftalmológica.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
