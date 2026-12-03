@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T14:34:20.159594+00:00",
+  "generated_at": "2026-12-03T15:05:36.181428+00:00",
   "date_display": "03 Dec 2026",
   "items": [
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "Beyond ‘WNL’ – A Year-End Reflection on Myopia Care",
-      "url": "https://reviewofmm.com/beyond-wnl-a-year-end-reflection-on-myopia-care/",
-      "summary_es": "Reflexión clínica sobre la evolución en la interpretación de hallazgos oftalmológicos normales en el contexto del manejo contemporáneo de miopía, cuestionando enfoques tradicionales y su impacto en la atención al paciente pediátrico.",
+      "title": "Impact of Education on High Myopia",
+      "url": "https://reviewofmm.com/impact-of-education-on-high-myopia/",
+      "summary_es": "Estudio epidemiológico escolar en China que examina la asociación entre la prevalencia de miopía alta en niños y adolescentes y el volumen de educación recibida en instituciones escolares, con implicaciones para el manejo y control de la progresión miópica en población pediátrica.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -17,7 +17,7 @@
       "source_short": "RoMM",
       "title": "SUNY Optometry Brings Breakthrough Vision Tech to Kids Nationwide",
       "url": "https://reviewofmm.com/suny-optometry-brings-breakthrough-vision-tech-to-kids-nationwide/",
-      "summary_es": "SUNY Optometry participó en ensayos clínicos multicéntricos que respaldaron la autorización FDA de los lentes Essilor Stellest para control de miopía, reconocidos como uno de los mejores inventos de 2026 por la revista TIME.",
+      "summary_es": "SUNY Optometry participó en ensayos clínicos multicéntricos que respaldaron la autorización FDA de los lentes Essilor Stellest para control de miopía, reconocidos como uno de los mejores inventos de 2026 por TIME Magazine.",
       "category": "INDUSTRY",
       "category_color": "#D42B2B",
       "category_label": "Industria"
@@ -25,9 +25,9 @@
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "AI Predictive Tools in Myopia Management: Merits and Ethics",
-      "url": "https://reviewofmm.com/ai-predictive-tools-in-myopia-management-merits-and-ethics/",
-      "summary_es": "Herramientas de inteligencia artificial para predicción en manejo de miopía permiten identificar individuos en riesgo, personalizar estrategias terapéuticas y optimizar el seguimiento clínico a largo plazo mediante análisis de grandes volúmenes de datos clínicos e imagenológicos.",
+      "title": "Beyond ‘WNL’ – A Year-End Reflection on Myopia Care",
+      "url": "https://reviewofmm.com/beyond-wnl-a-year-end-reflection-on-myopia-care/",
+      "summary_es": "Reflexión clínica sobre la evolución en la interpretación de hallazgos oftalmológicos normales en el contexto actual del manejo de miopía, cuestionando enfoques tradicionales y su impacto en la práctica contemporánea de cuidado miópico.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -35,9 +35,9 @@
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "How to Talk to Parents Who Want to ‘Wait and See’",
-      "url": "https://reviewofmm.com/how-to-talk-to-parents-who-want-to-wait-and-see/",
-      "summary_es": "Estrategia de comunicación con padres reticentes a iniciar manejo de miopía. Aborda cómo argumentar la intervención temprana ante actitud de \"esperar y ver\" cuando existen indicadores de progresión miópica en pacientes pediátricos.",
+      "title": "AI Predictive Tools in Myopia Management: Merits and Ethics",
+      "url": "https://reviewofmm.com/ai-predictive-tools-in-myopia-management-merits-and-ethics/",
+      "summary_es": "La inteligencia artificial emerge como herramienta prometedora en el manejo de la miopía, facilitando la identificación temprana de pacientes en riesgo, personalización de estrategias terapéuticas y monitoreo eficiente a largo plazo mediante análisis de datos clínicos e imagenológicos.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
