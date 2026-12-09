@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T23:44:47.206179+00:00",
-  "date_display": "08 Dec 2026",
+  "generated_at": "2026-12-09T12:00:47.136242+00:00",
+  "date_display": "09 Dec 2026",
   "items": [
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
       "title": "Impact of Education on High Myopia",
       "url": "https://reviewofmm.com/impact-of-education-on-high-myopia/",
-      "summary_es": "Estudio escolar de la Universidad de Wuhan examina la asociación entre la prevalencia de miopía alta en niños y adolescentes con la carga educativa recibida en instituciones escolares de China, analizando factores de riesgo en población pediátrica de 6 a 18 años.",
+      "summary_es": "Estudio de Wuhan University analiza la asociación entre educación escolar y prevalencia de miopía alta en menores de 6 a 18 años, investigando factores de riesgo en población pediátrica de Hubei, China, para optimizar estrategias de control y prevención.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -17,7 +17,7 @@
       "source_short": "RoMM",
       "title": "SUNY Optometry Brings Breakthrough Vision Tech to Kids Nationwide",
       "url": "https://reviewofmm.com/suny-optometry-brings-breakthrough-vision-tech-to-kids-nationwide/",
-      "summary_es": "SUNY Optometry participó en ensayos clínicos multicéntricos que contribuyeron a la autorización FDA de los lentes Essilor Stellest para control de miopía, reconocidos como uno de los mejores inventos de 2026 por TIME Magazine.",
+      "summary_es": "SUNY Optometry participó en ensayos clínicos multicéntricos que contribuyeron a la autorización de la FDA de los lentes Essilor Stellest®, reconocidos como uno de los mejores inventos de 2026 por TIME. El estudio proporcionó evidencia científica para respaldar la efectividad de esta tecnología innovadora en el control de la miopía.",
       "category": "INDUSTRY",
       "category_color": "#D42B2B",
       "category_label": "Industria"
@@ -27,7 +27,7 @@
       "source_short": "RoMM",
       "title": "Beyond ‘WNL’ – A Year-End Reflection on Myopia Care",
       "url": "https://reviewofmm.com/beyond-wnl-a-year-end-reflection-on-myopia-care/",
-      "summary_es": "Reflexión editorial sobre la evolución en la interpretación clínica de la miopía, cuestionando el concepto tradicional de \"dentro de los límites normales\" y su relevancia en el contexto actual del manejo miópico personalizado y basado en evidencia.",
+      "summary_es": "Reflexión clínica sobre la evolución en la interpretación de hallazgos oftalmológicos normales en el contexto actual del manejo de miopía, cuestionando la perspectiva tradicional de considerarla como una simple inconveniencia visual y proponiendo una visión más integral del cuidado miópico.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -37,7 +37,7 @@
       "source_short": "RoMM",
       "title": "AI Predictive Tools in Myopia Management: Merits and Ethics",
       "url": "https://reviewofmm.com/ai-predictive-tools-in-myopia-management-merits-and-ethics/",
-      "summary_es": "Herramientas de inteligencia artificial están transformando el manejo de la miopía mediante análisis predictivo de datos clínicos e imagenológicos para identificar individuos en riesgo, personalizar estrategias terapéuticas y optimizar el monitoreo a largo plazo en contexto de prevalencia global creciente.",
+      "summary_es": "Herramientas de inteligencia artificial para predicción de riesgo en manejo de miopía permiten identificar pacientes en riesgo y personalizar estrategias terapéuticas. El artículo analiza aplicaciones clínicas y consideraciones éticas del uso de AI en el monitoreo a largo plazo de la progresión miópica.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
