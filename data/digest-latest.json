@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T12:01:04.032716+00:00",
-  "date_display": "13 Dec 2026",
+  "generated_at": "2026-12-14T03:21:20.603559+00:00",
+  "date_display": "14 Dec 2026",
   "items": [
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "SUNY Optometry’s Dr. Lisa Ostrin Wins International Award for Childhood Myopia Research",
-      "url": "https://reviewofmm.com/suny-optometrys-dr-lisa-ostrin-wins-international-award-for-childhood-myopia-research/",
-      "summary_es": "La Dra. Lisa Ostrin recibió el Premio Bernard Gilmartin 2026 por investigación que identifica riesgos potenciales de seguridad láser en dispositivos de luz roja utilizados para desacelerar la miopía infantil, hallazgos relevantes para protocolos de control miópico.",
+      "title": "Impact of Education on High Myopia",
+      "url": "https://reviewofmm.com/impact-of-education-on-high-myopia/",
+      "summary_es": "Estudio escolar de la Universidad de Wuhan examina la asociación entre la prevalencia de miopía alta en niños y adolescentes con la cantidad de educación recibida, utilizando datos de más de mil escuelas en China para identificar factores de riesgo relacionados con condiciones oculares que amenazan la visión.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -17,7 +17,7 @@
       "source_short": "RoMM",
       "title": "Building Your Myopia A-Game CANADA 2026: Download Now",
       "url": "https://reviewofmm.com/building-your-myopia-a-game-canada-2026-download-now/",
-      "summary_es": "Guía práctica canadiense 2026 para profesionales de la visión sobre gestión de miopía como estándar clínico. Aborda estrategias de honorarios sostenibles, integración de lentes de control, optimización del equipo y comunicación efectiva con padres para crecimiento de práctica.",
+      "summary_es": "Guía práctica canadiense 2026 sobre gestión de miopía que proporciona estrategias para establecer estructuras de honorarios sostenibles, integrar lentes de control de miopía y optimizar el crecimiento de la práctica clínica mediante comunicación efectiva con padres.",
       "category": "PRACTICE",
       "category_color": "#0077C8",
       "category_label": "Gestión de consultorio"
@@ -25,19 +25,19 @@
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "Impact of Education on High Myopia",
-      "url": "https://reviewofmm.com/impact-of-education-on-high-myopia/",
-      "summary_es": "Estudio escolar de la Universidad de Wuhan examina la asociación entre la educación formal y la prevalencia de miopía alta en niños y adolescentes de China. Los hallazgos aportan evidencia sobre factores de riesgo educativos en el desarrollo de miopía de alto grado durante la edad escolar.",
-      "category": "CLINICAL",
-      "category_color": "#2EAA4A",
-      "category_label": "Control clínico"
+      "title": "SUNY Optometry’s Dr. Lisa Ostrin Wins International Award for Childhood Myopia Research",
+      "url": "https://reviewofmm.com/suny-optometrys-dr-lisa-ostrin-wins-international-award-for-childhood-myopia-research/",
+      "summary_es": "Investigadores de SUNY Optometry recibieron reconocimiento internacional por identificar riesgos potenciales de seguridad láser en dispositivos de luz roja utilizados para desacelerar la miopía infantil.",
+      "category": "INDUSTRY",
+      "category_color": "#D42B2B",
+      "category_label": "Industria"
     },
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
       "title": "Beyond ‘WNL’ – A Year-End Reflection on Myopia Care",
       "url": "https://reviewofmm.com/beyond-wnl-a-year-end-reflection-on-myopia-care/",
-      "summary_es": "Reflexión clínica de fin de año sobre la evolución en el manejo de la miopía, cuestionando la interpretación tradicional de \"dentro de los límites normales\" y su impacto en la atención contemporánea de pacientes miopes pediátricos y adultos.",
+      "summary_es": "Reflexión clínica sobre la evolución en la interpretación de hallazgos oftalmológicos normales en el contexto actual del manejo de miopía, cuestionando enfoques tradicionales y su impacto en la atención al paciente.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
