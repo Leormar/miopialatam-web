@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:16:33.079419+00:00",
+  "generated_at": "2026-12-15T12:00:43.596453+00:00",
   "date_display": "15 Dec 2026",
   "items": [
     {
@@ -7,7 +7,7 @@
       "source_short": "RoMM",
       "title": "Comparative Effectiveness of Four Myopia-Control Spectacle Lenses",
       "url": "https://reviewofmm.com/comparative-effectiveness-of-four-myopia-control-spectacle-lenses/",
-      "summary_es": "Estudio comparativo de efectividad clínica de cuatro diseños de lentes oftálmicas para control de miopía infantil frente a lentes monofocales. Los resultados demuestran variabilidad en los outcomes clínicos según el tipo de lente utilizado en la práctica.",
+      "summary_es": "Estudio comparativo de efectividad de cuatro diseños de lentes oftálmicas para control de miopía infantil frente a lentes monofocales. Los resultados demuestran variabilidad en los resultados clínicos según el diseño óptico utilizado en la práctica clínica.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -17,7 +17,7 @@
       "source_short": "RoMM",
       "title": "Building Your Myopia A-Game CANADA 2026: Download Now",
       "url": "https://reviewofmm.com/building-your-myopia-a-game-canada-2026-download-now/",
-      "summary_es": "Guía práctica canadiense 2026 para profesionales de la visión sobre gestión de miopía, abordando estrategias de honorarios sostenibles, integración de lentes de control e implementación de protocolos clínicos. Recurso enfocado en crecimiento de práctica y comunicación efectiva con pacientes.",
+      "summary_es": "Guía práctica para profesionales de la visión sobre gestión de la miopía en Canadá 2026, con estrategias para estructuras de honorarios sostenibles, integración de lentes de control miópico, optimización del equipo y comunicación efectiva con padres.",
       "category": "PRACTICE",
       "category_color": "#0077C8",
       "category_label": "Gestión de consultorio"
@@ -25,19 +25,19 @@
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "SUNY Optometry’s Dr. Lisa Ostrin Wins International Award for Childhood Myopia Research",
-      "url": "https://reviewofmm.com/suny-optometrys-dr-lisa-ostrin-wins-international-award-for-childhood-myopia-research/",
-      "summary_es": "La Dra. Lisa Ostrin de SUNY Optometry recibió el premio Bernard Gilmartin 2026 del Colegio de Optometristas del Reino Unido por investigación que identifica riesgos potenciales de seguridad láser en dispositivos de luz roja utilizados para desacelerar la miopía infantil.",
-      "category": "INDUSTRY",
-      "category_color": "#D42B2B",
-      "category_label": "Industria"
+      "title": "The Gift of a Lifetime: Beyond Myopia Management",
+      "url": "https://reviewofmm.com/the-gift-of-a-lifetime/",
+      "summary_es": "Caso clínico que documenta el manejo de miopía mediante ortoqueratología en paciente pediátrica desde los 8 años con error refractivo inicial de -4.00D, ilustrando el impacto clínico a largo plazo en la progresión hacia miopía alta y la relevancia del control temprano.",
+      "category": "CLINICAL",
+      "category_color": "#2EAA4A",
+      "category_label": "Control clínico"
     },
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "The Gift of a Lifetime: Beyond Myopia Management",
-      "url": "https://reviewofmm.com/the-gift-of-a-lifetime/",
-      "summary_es": "Caso clínico de manejo de miopía mediante ortoqueratología iniciado a los 8 años en paciente con error refractivo de -4.00 D OU, evitando progresión hacia miopía alta y demostrando el impacto clínico a largo plazo del tratamiento en la vida del paciente.",
+      "title": "One Family, Four Children, Four Strategies",
+      "url": "https://reviewofmm.com/one-family-four-children-four-strategies/",
+      "summary_es": "Caso clínico de seguimiento de cuatro hermanos con miopía en ambiente familiar controlado, donde se implementaron diferentes estrategias de manejo según características individuales, demostrando la importancia de la personalización terapéutica en el control progresivo de la refracción pediátrica.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
