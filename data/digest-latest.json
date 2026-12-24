@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-23T19:15:53.007145+00:00",
-  "date_display": "23 Dec 2026",
+  "generated_at": "2026-12-24T12:00:56.960212+00:00",
+  "date_display": "24 Dec 2026",
   "items": [
     {
-      "source": "Myopia Profile · Clinical",
-      "source_short": "Myopia Profile",
-      "title": "Soft contact lenses Ortho-k ARVO2026 Recap #1 – What's new in contact lens myopia control? The first recap from ARVO 2026 covers the latest evidence on soft contact lenses and orthokeratology for myopia control, including long-term and real-world data.",
-      "url": "https://www.myopiaprofile.com/articles/recap-1-ARVO-2026",
-      "summary_es": "Recapitulativo de ARVO 2026 sobre lentes de contacto blandos y ortoqueratología para control de miopía, con evidencia de largo plazo y datos de práctica clínica real que actualizan las opciones terapéuticas disponibles.",
+      "source": "Review of Myopia Management",
+      "source_short": "RoMM",
+      "title": "Taming the Elongation Curve: What 4,000 Children Reveal About HAL Lenses",
+      "url": "https://reviewofmm.com/taming-the-elongation-curve-what-4000-children-reveal-about-hal-lenses/",
+      "summary_es": "Estudio con 4.000 niños evalúa el desempeño clínico de lentes con tecnología de lentículas altamente asféricas (HAL) para el control de la miopía, ampliando la evidencia sobre esta estrategia óptica no invasiva como intervención segura en población pediátrica.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
     },
     {
-      "source": "Myopia Profile · Clinical",
-      "source_short": "Myopia Profile",
-      "title": "High myopia AAO2026 Recap Part 4: anterior and posterior ocular health in myopia management In this fourth and final article of our Academy 2026 recap series, we look at the ocular complications associated with myopia, alongside the effects of myopia control interventions on the pediatric ocular surface.",
-      "url": "https://www.myopiaprofile.com/articles/AAO2026-Recap-Part-4-Anterior-and-Posterior-Ocular-Health",
-      "summary_es": "Resumen de la sesión sobre miopía alta en AAO 2026 que abordó complicaciones oculares asociadas a la miopía y los efectos de las intervenciones de control miópico en la superficie ocular pediátrica.",
+      "source": "Review of Myopia Management",
+      "source_short": "RoMM",
+      "title": "Building Your Myopia A-Game CANADA 2026: Download Now",
+      "url": "https://reviewofmm.com/building-your-myopia-a-game-canada-2026-download-now/",
+      "summary_es": "Guía práctica canadiense 2026 para profesionales de la visión sobre gestión de miopía, enfocada en estrategias sostenibles de consultorios, estructuras de honorarios, integración de lentes de control y comunicación efectiva con padres.",
+      "category": "PRACTICE",
+      "category_color": "#0077C8",
+      "category_label": "Gestión de consultorio"
+    },
+    {
+      "source": "Review of Myopia Management",
+      "source_short": "RoMM",
+      "title": "EssilorLuxottica Details 2027 Medtech Shift, Previews Stellest Myopia Suite",
+      "url": "https://reviewofmm.com/essilorluxottica-details-2027-medtech-shift-previews-stellest-myopia-suite/",
+      "summary_es": "EssilorLuxottica presenta su estrategia de transformación hacia tecnologías médicas y anuncia el lanzamiento de la Stellest Myopia Suite en 2027, ampliando su portafolio en diagnóstico y gestión de enfermedades oftalmológicas con herramientas digitales integradas.",
       "category": "INDUSTRY",
       "category_color": "#D42B2B",
       "category_label": "Industria"
     },
     {
-      "source": "Myopia Profile · Clinical",
-      "source_short": "Myopia Profile",
-      "title": "Myopia control efficacy The next generation spectacle lenses for myopia control",
-      "url": "https://www.myopiaprofile.com/articles/the-next-generation-dims-and-halt-technology-spectacle-lenses-for-myopia-control",
-      "summary_es": "Análisis de la eficacia de las nuevas generaciones de lentes oftálmicas diseñados específicamente para el control de la miopía, evaluando su desempeño en la desaceleración del progreso miópico.",
-      "category": "CLINICAL",
-      "category_color": "#2EAA4A",
-      "category_label": "Control clínico"
-    },
-    {
-      "source": "Myopia Profile · Clinical",
-      "source_short": "Myopia Profile",
-      "title": "Axial length How much axial length growth is normal?",
-      "url": "https://www.myopiaprofile.com/articles/how-much-axial-length-growth-is-normal",
-      "summary_es": "Análisis sobre el crecimiento axial normal en ojos miópicos, abordando parámetros de referencia para distinguir cambios fisiológicos de progresión patológica en el manejo clínico pediátrico.",
-      "category": "CLINICAL",
-      "category_color": "#2EAA4A",
-      "category_label": "Control clínico"
+      "source": "Review of Myopia Management",
+      "source_short": "RoMM",
+      "title": "New Data on ZEISS MyoActive Spectacles Published in Ophthalmology Science",
+      "url": "https://reviewofmm.com/new-data-on-zeiss-myoactive-spectacles-published-in-ophthalmology-science/",
+      "summary_es": "ZEISS publicó resultados clínicos de un año de los lentes MyoActive en Ophthalmology Science, demostrando reducción del 72% en progresión de equivalente esférico y 67% en elongación axial comparado con lentes monofocales mediante tecnología M.O.V.E. patentada.",
+      "category": "INDUSTRY",
+      "category_color": "#D42B2B",
+      "category_label": "Industria"
     }
   ]
 }
