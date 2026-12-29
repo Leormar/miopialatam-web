@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T12:00:52.888941+00:00",
+  "generated_at": "2026-12-29T19:39:42.924804+00:00",
   "date_display": "29 Dec 2026",
   "items": [
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "New Data on ZEISS MyoActive Spectacles Published in Ophthalmology Science",
-      "url": "https://reviewofmm.com/new-data-on-zeiss-myoactive-spectacles-published-in-ophthalmology-science/",
-      "summary_es": "ZEISS publicó resultados de un año del ensayo clínico controlado de los lentes MyoActive, demostrando reducción del 72% en progresión de equivalente esférico y 67% en elongación axial comparado con lentes monofocales. Los datos fueron publicados en Ophthalmology Science.",
+      "title": "Taming the Elongation Curve: What 4,000 Children Reveal About HAL Lenses",
+      "url": "https://reviewofmm.com/taming-the-elongation-curve-what-4000-children-reveal-about-hal-lenses/",
+      "summary_es": "Estudio con 4.000 niños evalúa el desempeño clínico de lentes con tecnología de lentículas altamente asféricas (HAL) en el control de elongación axial. Los resultados amplían la evidencia de eficacia de esta estrategia óptica no invasiva para el manejo de la miopía pediátrica.",
       "category": "CLINICAL",
       "category_color": "#2EAA4A",
       "category_label": "Control clínico"
@@ -17,7 +17,7 @@
       "source_short": "RoMM",
       "title": "Building Your Myopia A-Game CANADA 2026: Download Now",
       "url": "https://reviewofmm.com/building-your-myopia-a-game-canada-2026-download-now/",
-      "summary_es": "Guía práctica canadiense 2026 sobre gestión de miopía que aborda estrategias de atención clínica y crecimiento de práctica, incluyendo estructuras de honorarios sostenibles, integración de lentes de control e comunicación con padres.",
+      "summary_es": "Guía práctica canadiense 2026 para profesionales de la visión sobre gestión sostenible de miopía, abordando estructuras de honorarios, integración de lentes de control, optimización de equipo y comunicación con padres para convertir la miopía en estándar clínico.",
       "category": "PRACTICE",
       "category_color": "#0077C8",
       "category_label": "Gestión de consultorio"
@@ -27,7 +27,7 @@
       "source_short": "RoMM",
       "title": "EssilorLuxottica Details 2027 Medtech Shift, Previews Stellest Myopia Suite",
       "url": "https://reviewofmm.com/essilorluxottica-details-2027-medtech-shift-previews-stellest-myopia-suite/",
-      "summary_es": "EssilorLuxottica presenta su estrategia de transformación hacia tecnologías médicas y anuncia el lanzamiento de la Stellest Myopia Suite en 2027, ampliando su portafolio en diagnóstico oftalmológico y manejo de enfermedades oculares.",
+      "summary_es": "EssilorLuxottica presenta su estrategia de transformación hacia tecnologías médicas, con lanzamiento previsto de la Suite Stellest para manejo de miopía en 2027, ampliando su portafolio en diagnóstico y gestión de enfermedades oftalmológicas.",
       "category": "INDUSTRY",
       "category_color": "#D42B2B",
       "category_label": "Industria"
@@ -35,12 +35,12 @@
     {
       "source": "Review of Myopia Management",
       "source_short": "RoMM",
-      "title": "Taming the Elongation Curve: What 4,000 Children Reveal About HAL Lenses",
-      "url": "https://reviewofmm.com/taming-the-elongation-curve-what-4000-children-reveal-about-hal-lenses/",
-      "summary_es": "Estudio con 4,000 niños demuestra la efectividad de lentes oftálmicas con tecnología de lentículos altamente asféricos (HAL) en el control de la elongación axial y progresión miópica, ampliando la evidencia clínica disponible más allá de los ensayos previos.",
-      "category": "CLINICAL",
-      "category_color": "#2EAA4A",
-      "category_label": "Control clínico"
+      "title": "New Data on ZEISS MyoActive Spectacles Published in Ophthalmology Science",
+      "url": "https://reviewofmm.com/new-data-on-zeiss-myoactive-spectacles-published-in-ophthalmology-science/",
+      "summary_es": "ZEISS publicó datos clínicos de lentes MyoActive en Ophthalmology Science, demostrando reducción del 72% en progresión de equivalente esférico y 67% en elongación axial a 12 meses versus lentes de visión simple. Los resultados provienen de un ensayo clínico aleatorizado con tecnología M.O.V.E. patentada.",
+      "category": "INDUSTRY",
+      "category_color": "#D42B2B",
+      "category_label": "Industria"
     }
   ]
 }
